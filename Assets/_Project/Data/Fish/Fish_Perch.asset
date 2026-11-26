@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 976b08d571488364a9856f60f05cdafa, type: 3}
+  m_Name: Fish_Perch
+  m_EditorClassIdentifier: Assembly-CSharp::FishingGame.FishData
+  displayName: Perch
+  icon: {fileID: -3818862038994612545, guid: 135e660f1da06564184de68bd30c2085, type: 3}
+  description: 
+  rarity: 0
+  difficultyMultiplier: 1
+  minWeight: 0.3
+  maxWeight: 1.2
+  pricePerKg: 12
+  islands: 01000000

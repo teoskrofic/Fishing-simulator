@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 976b08d571488364a9856f60f05cdafa, type: 3}
+  m_Name: Fish_Catfish
+  m_EditorClassIdentifier: Assembly-CSharp::FishingGame.FishData
+  displayName: Catfish
+  icon: {fileID: -61703206499649133, guid: 16c198ffe6891ef4f966175f5b9d2f2e, type: 3}
+  description: 
+  rarity: 1
+  difficultyMultiplier: 1
+  minWeight: 2
+  maxWeight: 10
+  pricePerKg: 8
+  islands: 02000000

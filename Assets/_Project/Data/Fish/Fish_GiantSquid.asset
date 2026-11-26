@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 976b08d571488364a9856f60f05cdafa, type: 3}
+  m_Name: Fish_GiantSquid
+  m_EditorClassIdentifier: Assembly-CSharp::FishingGame.FishData
+  displayName: Giant Squid
+  icon: {fileID: -540622505872433622, guid: 90ef7b237d8a7244dbf4fa96c5c3a603, type: 3}
+  description: 
+  rarity: 3
+  difficultyMultiplier: 1
+  minWeight: 50
+  maxWeight: 200
+  pricePerKg: 12
+  islands: 05000000

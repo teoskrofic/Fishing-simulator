@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c39a70de8a671b14e85267d1142adc83, type: 3}
+  m_Name: Rod_6_Legendary
+  m_EditorClassIdentifier: Assembly-CSharp::FishingGame.RodData
+  displayName: Legendary Rod
+  icon: {fileID: 0}
+  price: 100000
+  tier: 6
+  luck: 45
+  control: 2
+  reelSpeed: 1.8
+  color: {r: 1, g: 0.75, b: 0.2, a: 1}

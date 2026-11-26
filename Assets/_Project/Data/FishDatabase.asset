@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc91aad567f1bfd47bbae75eda8a9658, type: 3}
+  m_Name: FishDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::FishingGame.FishDatabase
+  allFish:
+  - {fileID: 11400000, guid: ea7904b4fdaca3340bc1377af730dd37, type: 2}
+  - {fileID: 11400000, guid: 234f7b5e73aa03d459fc3d97c2e823db, type: 2}
+  - {fileID: 11400000, guid: 4bb1e3d1a010dea4da3505abc144a45a, type: 2}
+  - {fileID: 11400000, guid: cb0f5d2409323184bb5574a9a2839287, type: 2}
+  - {fileID: 11400000, guid: 802de99bb00e2e348bdda7eeea59fc0b, type: 2}
+  - {fileID: 11400000, guid: 47d42e9968e24f34ebe47d90b83b6441, type: 2}
+  - {fileID: 11400000, guid: b6f46f3cd2486424a9b4cd9eeb8d1347, type: 2}
+  - {fileID: 11400000, guid: 6d6fe4243322b004a90a91053cbc82f2, type: 2}
+  - {fileID: 11400000, guid: 616d9f98c52145f4cb684d77a02bf309, type: 2}
+  - {fileID: 11400000, guid: fcbadbc9c90783747848203ea5df6330, type: 2}
+  - {fileID: 11400000, guid: 1018985b38a1eff43b16818b13fc3b50, type: 2}
+  - {fileID: 11400000, guid: ecd4d00d54b5ef04fa584f06c804b116, type: 2}
+  - {fileID: 11400000, guid: 703eab7a47593fd46a6e27f1e5a79180, type: 2}
+  - {fileID: 11400000, guid: e045a509376caf246ab772bed62ee142, type: 2}
+  - {fileID: 11400000, guid: 6ce57b222ab37ad4193fb1f9045b3502, type: 2}
+  - {fileID: 11400000, guid: ff05fe1e593e128428e5cd9f83b7a2f9, type: 2}
+  - {fileID: 11400000, guid: 1ef491c368cf40a4c9ced225c1c76ffc, type: 2}
+  - {fileID: 11400000, guid: 65126898bf5e5494a830d8665c086dd5, type: 2}
